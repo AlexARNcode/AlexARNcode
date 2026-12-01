@@ -5,6 +5,8 @@
 
 ## 💻 Tech Stack
 
+Any stack really (AI). But my background is: 
+
 ### Backend
 - **Languages:** PHP  
 - **Frameworks:** Laravel  
